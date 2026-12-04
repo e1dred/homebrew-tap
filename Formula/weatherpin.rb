@@ -1,8 +1,8 @@
 class Weatherpin < Formula
   desc "Pin any place to GNOME Weather by typing its name"
   homepage "https://github.com/e1dred/weatherpin"
-  url "https://github.com/e1dred/weatherpin/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "5a3fc9c553fce91956aff673c7e9d7863e274d9a7f07c8c98ab8ab1fad690533"
+  url "https://github.com/e1dred/weatherpin/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "44b0890036c86ef51d96d7739aaf803e2c8339400f8aa9fb7adbbb1c078f99a5"
   license "0BSD"
 
   depends_on "jq"
